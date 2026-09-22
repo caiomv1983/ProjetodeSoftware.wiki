@@ -53,7 +53,9 @@ flowchart LR
 **Elementos:** campo "Número de celular" preenchido, botão primário "Enviar código por SMS".
 **Ação do usuário:** confirma o número e avança.
 
-[IMAGEM — Tela 1]
+<img width="780" height="1688" alt="01-Celular" src="https://github.com/user-attachments/assets/c2878339-ed96-4d50-bfa6-de72e2bccf7f" />
+
+
 
 ### Tela 2 — Confirmar código SMS
 **Objetivo:** validar a identidade do assinante (passos 2–4).
@@ -61,21 +63,21 @@ flowchart LR
 **Ação do usuário:** digita o código recebido e confirma.
 **Observação:** o fluxo alternativo FA1 (código inválido, até 3 tentativas) será tratado na N2, no Diagrama de Sequência e no código — o storyboard mostra apenas o caminho feliz.
 
-[IMAGEM — Tela 2]
+<img width="780" height="1688" alt="02-Codigo" src="https://github.com/user-attachments/assets/f037bdce-a864-426f-be5c-03aef29d5fcb" />
 
 ### Tela 3 — Escolher plano
 **Objetivo:** apresentar os planos disponíveis com quantidade de refeições, periodicidade e valor (passo 5) e capturar a escolha (passo 6).
 **Elementos:** 3 cartões de plano (Semanal / Quinzenal / Mensal), o plano escolhido destacado visualmente.
 **Ação do usuário:** seleciona o plano Quinzenal e confirma.
 
-[IMAGEM — Tela 3]
+<img width="780" height="1688" alt="03-Planos" src="https://github.com/user-attachments/assets/4977a213-96b8-4154-8928-3e1e800595f1" />
 
 ### Tela 4 — Preferências alimentares
 **Objetivo:** registrar a preferência que vai filtrar o cardápio nas telas seguintes (passos 7–9).
 **Elementos:** 3 cartões de preferência (Tradicional / Vegetariana / Sem lactose).
 **Ação do usuário:** seleciona "Tradicional" e continua.
 
-[IMAGEM — Tela 4]
+<img width="780" height="1688" alt="04-Preferencias" src="https://github.com/user-attachments/assets/ff7540f9-615e-4f2c-b111-fa3e8d8e521b" />
 
 ### Tela 5 — Pratos principais
 **Objetivo:** exibir o cardápio filtrado pela preferência e permitir a seleção até o limite do plano (passos 10–12).
@@ -83,35 +85,35 @@ flowchart LR
 **Ação do usuário:** seleciona os pratos principais desejados.
 **Observação:** o fluxo alternativo FA2 (limite excedido) será tratado na N2.
 
-[IMAGEM — Tela 5]
+<img width="780" height="1688" alt="05-PratosPrincipais" src="https://github.com/user-attachments/assets/68e7baa4-db68-461b-aa81-a195b5f1e5d5" />
 
 ### Tela 6 — Acompanhamentos
 **Objetivo:** complementar o pedido (passos 13–15).
 
-[IMAGEM — Tela 6]
+<img width="780" height="1688" alt="06-Acompanhamentos" src="https://github.com/user-attachments/assets/1d7094f2-7b47-4b63-9556-10ec4ee8e1d0" />
 
 ### Tela 7 — Sobremesas
 **Objetivo:** finalizar a composição do pedido (passos 16–18).
 
-[IMAGEM — Tela 7]
+<img width="780" height="1688" alt="07-Sobremesas" src="https://github.com/user-attachments/assets/bac8464a-59c5-4a03-a11a-14c6f6f43863" />
 
 ### Tela 8 — Resumo do pedido + endereço de entrega
 **Objetivo:** apresentar a composição completa do pedido e capturar o endereço (passos 19–22).
 **Elementos:** cartão-resumo do pedido, campos de endereço preenchidos.
 
-[IMAGEM — Tela 8]
+<img width="780" height="1688" alt="08-ResumoEndereco" src="https://github.com/user-attachments/assets/8b04a8f3-e59b-4317-93f4-94604b345e9b" />
 
 ### Tela 9 — Pagamento
 **Objetivo:** apresentar o valor total e capturar os dados de pagamento, disparando a autorização com a Operadora de Cartão de Crédito (passos 23–27).
 **Elementos:** valor total em destaque, campos de cartão (mascarados).
 **Observação:** o fluxo alternativo FA3 (pagamento não autorizado, com nova tentativa) será tratado na N2.
 
-[IMAGEM — Tela 9]
+<img width="780" height="1688" alt="09-Pagamento" src="https://github.com/user-attachments/assets/4145fbd5-b046-4047-b7a5-21e148d5134b" />
 
 ### Tela 10 — Confirmação da assinatura
 **Objetivo:** confirmar a ativação da assinatura com plano, refeições, endereço, previsão de entrega e protocolo (passos 28–32).
 
-[IMAGEM — Tela 10]
+<img width="780" height="1688" alt="10-Confirmacao" src="https://github.com/user-attachments/assets/4e151f8b-62dd-4569-9393-f7e7cab6dd20" />
 
 ---
 
